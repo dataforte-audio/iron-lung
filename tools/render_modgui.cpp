@@ -109,17 +109,25 @@ static bool write_modgui_text(const std::string& dir)
     css += ".il-pedal { position: relative; width: " + px(W) + "; height: " + px(H) +
            "; background-image: url(/resources/pedal.png{{{ns}}}); background-size: " +
            px(W) + " " + px(H) + "; background-repeat: no-repeat; }\n";
+    // z-index: mod-ui lays an invisible .mod-drag-handle over the whole pedal with
+    // z-index 20 (html/css/pedals.css), so a control without a z-index never
+    // receives clicks or wheel events - only the footswitch, which mod-ui gives
+    // z-index 20 and a later place in the DOM. 30 puts ours above it.
     css += ".il-pedal .il-knob, .il-pedal .il-switch, .il-pedal .il-led, .il-pedal .il-foot"
-           " { position: absolute; cursor: pointer; }\n";
+           " { position: absolute; cursor: pointer; z-index: 30; }\n";
     for (int i = 0; i < 4; ++i)
         css += std::string(".il-pedal .il-") + sym[i] + " { " +
                place(KX[i], KNOB_Y, KNOB_BOX, KNOB_BOX) + " " +
                film("knob.png", KNOB_FRAMES, KNOB_BOX) + " }\n";
     css += ".il-pedal .il-switch { " + place(SW_X, SW_Y, SWITCH_BOX, SWITCH_BOX) + " " +
            film("switch.png", 2, SWITCH_BOX) + " }\n";
-    css += ".il-pedal .il-led { " + place(LED_X, LED_Y, LED_BOX, LED_BOX) + " " +
-           film("led.png", 2, LED_BOX) + " }\n";
-    css += ".il-pedal .il-led.on { background-position: -" + px(LED_BOX) + " 0px; }\n";
+    // the bypass light: mod-ui styles every .mod-light.on/.off with its own
+    // 32x32 red-light images (.mod-pedal .mod-light.on/.off in pedals.css),
+    // which our 2-frame strip would then stretch and crop. Out-specify it.
+    css += ".mod-pedal.il-pedal .il-led { " + place(LED_X, LED_Y, LED_BOX, LED_BOX) + " " +
+           film("led.png", 2, LED_BOX) + " background-position: 0px 0px; }\n";
+    css += ".mod-pedal.il-pedal .il-led.off { background-position: 0px 0px; }\n";
+    css += ".mod-pedal.il-pedal .il-led.on { background-position: -" + px(LED_BOX) + " 0px; }\n";
     css += ".il-pedal .il-foot { " + place(FOOT_X, FOOT_Y, FOOT_BOX, FOOT_H) +
            " border-radius: 8px; }\n";
     css += ".il-pedal .mod-pedal-input, .il-pedal .mod-pedal-output { top: " + px(285) + "; }\n";
