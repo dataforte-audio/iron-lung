@@ -71,7 +71,7 @@ protected:
                "threshold, high ratio. Controls are pot positions as on the pedal.";
     }
     const char* getMaker() const override { return "Dataforte"; }
-    const char* getHomePage() const override { return "https://github.com/tristantarrant/iron-lung"; }
+    const char* getHomePage() const override { return "https://github.com/dataforte-audio/iron-lung"; }
     const char* getLicense() const override { return "GPL-2.0-or-later"; }
     uint32_t getVersion() const override { return d_version(1, 0, 0); }
     int64_t getUniqueId() const override { return d_cconst('I', 'r', 'L', 'u'); }
