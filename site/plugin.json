@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dataforte-audio/site-spec/v1/plugin.schema.json",
+  "schema_version": 1,
+  "id": "ironlung",
+  "name": "Iron Lung",
+  "tagline": "The 1986 CS-3, with the VCA later production replaced",
+  "categories": [
+    "compressor"
+  ],
+  "tags": [
+    "compressor",
+    "vca",
+    "sustain",
+    "cs-3"
+  ],
+  "features": [
+    "NEC uPC1252H2 current-mode VCA, with its 8.8 kHz I/V pole",
+    "Sidechain rectifier and attack network from the 1986 service notes",
+    "Treble cut/boost stage after the VCA, where the circuit has it",
+    "A VCA switch for the later production part"
+  ],
+  "based_on": {
+    "circuit": "CS-3 Compression Sustainer",
+    "year": 1986,
+    "maker": "BOSS",
+    "note": "The first version, with the uPC1252H2 (DBX 1252) VCA, after the August 1986 service notes."
+  },
+  "status": "stable",
+  "hero": "images/hero.png",
+  "hero_alt": "Iron Lung at its default settings",
+  "gallery": [],
+  "demos": [],
+  "presets_file": "presets.json",
+  "attribution": [
+    {
+      "name": "DPF",
+      "license": "GPL-2.0-or-later",
+      "url": "https://github.com/DISTRHO/DPF"
+    },
+    {
+      "name": "Faust",
+      "license": "GPL-2.0-or-later",
+      "url": "https://faust.grame.fr"
+    }
+  ],
+  "links": {}
+}

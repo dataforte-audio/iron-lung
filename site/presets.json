@@ -1,0 +1,89 @@
+[
+  {
+    "name": "Noon - default",
+    "values": {
+      "level": 5,
+      "tone": 5,
+      "attack": 5,
+      "sustain": 5,
+      "vca": 0
+    }
+  },
+  {
+    "name": "Manual - as a compressor (LEVEL 10:00, TONE 1:30, ATTACK 11:00)",
+    "values": {
+      "level": 3,
+      "tone": 6.6,
+      "attack": 4,
+      "sustain": 4.6,
+      "vca": 0
+    },
+    "source": "BOSS owner's manual knob diagrams"
+  },
+  {
+    "name": "Manual - as a limiter (SUSTAIN 10:00)",
+    "values": {
+      "level": 3,
+      "tone": 6.6,
+      "attack": 4,
+      "sustain": 3,
+      "vca": 0
+    },
+    "source": "BOSS owner's manual, as a limiter"
+  },
+  {
+    "name": "Always-on, subtle (BOSS article: attack/sustain at 12)",
+    "values": {
+      "level": 5,
+      "tone": 6,
+      "attack": 5,
+      "sustain": 5,
+      "vca": 0
+    },
+    "source": "BOSS Pedal Partners article: attack and sustain at 12 o'clock"
+  },
+  {
+    "name": "Clean and open (reviewer: sustain 9:00, tone 1:00)",
+    "values": {
+      "level": 5,
+      "tone": 6,
+      "attack": 5,
+      "sustain": 2,
+      "vca": 0
+    },
+    "source": "Ovnilab review: sustain near minimum, tone flat near 1:00"
+  },
+  {
+    "name": "Country snap (pick attack forward)",
+    "values": {
+      "level": 6,
+      "tone": 7,
+      "attack": 8,
+      "sustain": 5,
+      "vca": 0
+    },
+    "source": "Guitar Chalk setting guide (a guide's suggestion, not an artist's)"
+  },
+  {
+    "name": "Squashed funk (fast attack, high sustain)",
+    "values": {
+      "level": 7,
+      "tone": 8,
+      "attack": 2,
+      "sustain": 8,
+      "vca": 0
+    },
+    "source": "Guitar Chalk setting guide"
+  },
+  {
+    "name": "Infinite sustain lead (later VCA)",
+    "values": {
+      "level": 6,
+      "tone": 5,
+      "attack": 6,
+      "sustain": 9,
+      "vca": 1
+    },
+    "source": "Guitar Chalk setting guide + the later VCA"
+  }
+]
