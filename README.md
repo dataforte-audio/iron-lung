@@ -93,10 +93,15 @@ VST3/CLAP. Adding or editing a preset means editing the JSON and running
 
 ## GUI
 
-The pedal is drawn with cairo in a fixed design space (`340 × 540`) and
-scaled with the window, aspect ratio kept (resizable from 0.5×). Knobs
-drag (Shift for fine), take the mouse wheel and double-click to reset;
-the VCA switch and the tread (bypass) click. The "IRON LUNG" wordmark is
+The face is **The Diving Bell**, a full-bleed cairo scene: a wide brass
+bell and corselet stand on the seabed with air hoses, a riveted porthole
+and the helmet lamp (the CHECK light); the four knobs are valve wheels on
+the bell, the VCA is a brass slide, and the footswitch is a bolted hatch.
+
+The pedal is drawn in a fixed design space (`340 × 540`) and scaled with
+the window, aspect ratio kept (resizable from 0.5×). Knobs drag (Shift for
+fine), take the mouse wheel and double-click to reset; the VCA switch and
+the tread (bypass) click. The "IRON LUNG" wordmark is
 baked from **Anton** and the "dataforte" maker line from **Bitcount Grid
 Double** (both SIL OFL 1.1; see `plugins/IronLung/fonts/`) so the UI and
 the modgui are identical on machines without the fonts.

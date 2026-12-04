@@ -136,13 +136,13 @@ test-ui: ttl
 	  $(CURDIR)/$(BUNDLE)/ 340x540 portmap:lv2_enabled=7 \
 	  size:340x540 shot:$(UI_SHOTS)/default.png \
 	  set:2=5 set:3=5 set:4=5 set:5=5 set:6=0 set:7=0 shot:$(UI_SHOTS)/host-values.png \
-	  drag:53.75,140,-50 expect:2\>7 \
-	  wheel:128.75,140,5 expect:3=6 \
-	  drag:128.75,140,60 expect:3\<7 dclick:128.75,140 expect:3=5 \
-	  click:170,225 expect:6=1 \
+	  drag:52.5,300,-50 expect:2\>7 \
+	  wheel:130,300,5 expect:3=6 \
+	  drag:130,300,60 expect:3\<7 dclick:130,300 expect:3=5 \
+	  click:170,390 expect:6=1 \
 	  click:170,461.75 expect:7=1 \
 	  resize:680x1080 size:680x1080 shot:$(UI_SHOTS)/680x1080.png \
-	  drag:203.75,140,40 expect:4\<10 \
+	  drag:207.5,300,40 expect:4\<10 \
 	  resize:500x300 shot:$(UI_SHOTS)/500x300-letterbox.png \
 	  click:170,461.75 expect:7=0 \
 	  program:0,1 shot:$(UI_SHOTS)/preset.png
